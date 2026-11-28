@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pulse-background: #020617;
+  --color-pulse-surface: #0f172a;
+  --color-pulse-border: #1e293b;
+  --color-pulse-primary: #22d3ee;
+  --color-pulse-text: #f8fafc;
+  --color-pulse-muted: #94a3b8;
+
+  --color-sentiment-positive: #22c55e;
+  --color-sentiment-neutral: #eab308;
+  --color-sentiment-negative: #ef4444;
+}
