@@ -1,75 +1,173 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Pulse
 
-Currently, two official plugins are available:
+### Public Sentiment Intelligence
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Pulse is a full-stack analytics project designed to explore
+public sentiment, emotional patterns, and emerging trends
+across online conversations.
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Pulse aims to transform publicly available social media data
+into meaningful insights through sentiment analysis, emotion
+classification, and interactive data visualization.
 
-## Expanding the ESLint configuration
+The project focuses on understanding how online conversations
+evolve over time and across different topics.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Project Objectives
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Build a scalable, maintainable React application.
+- Process real-time public social media data.
+- Identify sentiment and emotional patterns.
+- Visualize historical trends and emerging topics.
+- Develop a robust full-stack architecture.
+- Provide transparent and accessible data insights.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Planned Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Real-time sentiment monitoring
+- Positive, negative, and neutral sentiment classification
+- Emotion classification
+- Trending topic analysis
+- Historical sentiment comparisons
+- Interactive charts and visualizations
+- Responsive dashboard
+- Light and dark modes
+- REST API integration
 
+## Technology Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS v4
+- Recharts (planned)
+
+### Backend (Planned)
+
+- Node.js
+- Express.js
+- MariaDB
+- Bluesky Jetstream
+- Sentiment analysis and emotion classification
+
+### Development Tools
+
+- Git
+- GitHub
+- ESLint
+- npm
+- Docker (planned)
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Navigate to the Pulse project directory:
+
+```bash
+cd pulse
+npm ci
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Start the development server:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev
 ```
+
+Open the local URL displayed in the terminal.
+
+## Available Commands
+
+| Command | Description |
+|---|---|
+| `npm ci` | Install locked dependencies |
+| `npm run dev` | Start the development server |
+| `npm run build` | Generate a production build |
+| `npm run lint` | Run ESLint checks |
+| `npm run preview` | Preview the production build |
+
+## Project Structure
+
+```text
+pulse/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── dashboard/
+│   │   ├── layout/
+│   │   │   ├── Header.tsx
+│   │   │   └── Footer.tsx
+│   │   └── ui/
+│   ├── data/
+│   ├── hooks/
+│   ├── pages/
+│   │   └── Dashboard.tsx
+│   ├── services/
+│   ├── types/
+│   ├── utils/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.ts
+└── README.md
+```
+
+## Development Roadmap
+
+- [x] Module 1 — Project Foundation
+- [ ] Module 2 — React Fundamentals
+- [ ] Module 3 — Dashboard UI
+- [ ] Module 4 — Data Visualization
+- [ ] Module 5 — Advanced React
+- [ ] Module 6 — Backend Development
+- [ ] Module 7 — Bluesky Integration
+- [ ] Module 8 — Sentiment Analysis
+- [ ] Module 9 — Database Development
+- [ ] Module 10 — Full-Stack Integration
+- [ ] Module 11 — Testing and Quality Assurance
+- [ ] Module 12 — Deployment and Portfolio
+
+## Engineering Principles
+
+- Separation of concerns
+- Reusable components
+- Modular architecture
+- Type safety
+- Maintainability
+- Scalability
+- Accessibility
+- Data transparency
+
+## Data Transparency
+
+Pulse is designed to analyze samples of publicly available
+social media conversations.
+
+Sentiment scores and emotional classifications should not
+be interpreted as definitive measurements of the emotional
+state of the general population.
+
+## Project Status
+
+Under active development.
+
+Pulse is being developed incrementally through structured
+lessons, practical exercises, and version-controlled
+development milestones.
